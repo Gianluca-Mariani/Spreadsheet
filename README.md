@@ -1,5 +1,7 @@
 # Spreadsheet Application
 
+![CI](https://github.com/Gianluca-Mariani/Spreadsheet/actions/workflows/ci.yml/badge.svg)
+
 A spreadsheet application written in Java that supports cell values, formulas, references, dependency tracking, and automatic updates through a graphical user interface.
 
 This project was originally developed as part of the spreadsheet assignment sequence from Northeastern University's CS3500: Object-Oriented Design course and was further extended as a personal software engineering project.
